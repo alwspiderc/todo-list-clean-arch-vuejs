@@ -1,17 +1,27 @@
 {
-  "name": "todo-list-clean-arch-vuejs",
-  "type": "module",
-  "private": true,
-  "scripts": {
-    "build": "nuxt build",
-    "dev": "nuxt dev",
-    "generate": "nuxt generate",
-    "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
-  },
-  "dependencies": {
-    "nuxt": "^4.2.1",
-    "vue": "^3.5.24",
-    "vue-router": "^4.6.3"
-  }
+	"name": "todo-list-clean-arch-vuejs",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"build": "nuxt build",
+		"dev": "nuxt dev",
+		"generate": "nuxt generate",
+		"preview": "nuxt preview",
+		"postinstall": "nuxt prepare"
+	},
+	"dependencies": {
+		"@nuxt/eslint": "^1.10.0",
+		"@nuxt/fonts": "^0.11.4",
+		"@nuxt/image": "^1.11.0",
+		"@nuxt/scripts": "^0.13.0",
+		"@nuxtjs/i18n": "^10.2.0",
+		"@nuxtjs/tailwindcss": "^6.14.0",
+		"@unhead/vue": "^2.0.19",
+		"axios": "^1.13.1",
+		"eslint": "^9.39.1",
+		"nuxt": "^4.2.0",
+		"vue": "^3.5.22",
+		"vue-router": "^4.6.3"
+	},
+	"devDependencies": {}
 }

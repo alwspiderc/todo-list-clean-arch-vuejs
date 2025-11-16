@@ -1,5 +1,9 @@
-<script setup>
-let listTasks = [
+<script setup lang="ts">
+type Task = {
+	title: string;
+};
+
+let listTasks: Task[] = [
 	{
 		title: 'Estudar Vue.js'
 	},
